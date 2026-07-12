@@ -1,0 +1,10 @@
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\bin\Debug\tictactoe.exe.config
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\bin\Debug\tictactoe.exe
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\bin\Debug\tictactoe.pdb
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.csproj.AssemblyReference.cache
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.Form1.resources
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.Properties.Resources.resources
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.csproj.GenerateResource.cache
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.csproj.CoreCompileInputs.cache
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.exe
+C:\Users\hatem\Documents\Visual Studio 2022\assigningment\tictactoe\tictactoe\obj\Debug\tictactoe.pdb
